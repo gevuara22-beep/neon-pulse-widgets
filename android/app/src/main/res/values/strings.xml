@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NeonPulse Widgets</string>
+    <string name="widget_clock_name">NeonPulse: الساعة والطقس</string>
+    <string name="widget_clock_desc">ساعة رقمية بطابع سايبر بانك مع التاريخ الهجري والميلادي والطقس والبطارية</string>
+    <string name="widget_prayer_name">NeonPulse: الصلاة والأذكار</string>
+    <string name="widget_prayer_desc">مواقيت الصلاة الخمس والعد التنازلي وذكر يومي مع مسبحة تفاعلية</string>
+    <string name="widget_tasks_name">NeonPulse: المهام والعادات</string>
+    <string name="widget_tasks_desc">قائمة مهام يومية تفاعلية مع شريط إنجاز وسلاسل عادات وملاحظة سريعة</string>
+    <string name="widget_system_name">NeonPulse: مراقبة النظام</string>
+    <string name="widget_system_desc">لوحة تليمتري تعرض البطارية والذاكرة العشوائية والتخزين والشبكة مباشرة</string>
+</resources>

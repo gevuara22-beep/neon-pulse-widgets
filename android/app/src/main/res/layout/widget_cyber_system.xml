@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/system_widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_widget_cyan"
+    android:orientation="vertical"
+    android:padding="13dp"
+    android:layoutDirection="ltr">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/sys_header"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="&gt;_ SYS.TELEMETRY"
+            android:textColor="#00F0FF"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:fontFamily="monospace" />
+
+        <TextView
+            android:id="@+id/btn_sys_poll"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_cyber_btn"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:paddingTop="3dp"
+            android:paddingBottom="3dp"
+            android:text="POLL ↻"
+            android:textColor="#00F0FF"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:fontFamily="monospace" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="6dp"
+            android:orientation="vertical">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="BAT" android:textColor="#7D93B2" android:textSize="10sp" android:fontFamily="monospace" />
+                <TextView android:id="@+id/sys_bat_val" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="84%" android:textColor="#00F0FF" android:textSize="11sp" android:textStyle="bold" android:fontFamily="monospace" />
+            </LinearLayout>
+            <ProgressBar android:id="@+id/sys_bat_bar" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="6dp" android:layout_marginTop="4dp" android:max="100" android:progress="84" android:progressDrawable="@drawable/progress_neon_primary" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="6dp"
+            android:orientation="vertical">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="RAM" android:textColor="#7D93B2" android:textSize="10sp" android:fontFamily="monospace" />
+                <TextView android:id="@+id/sys_ram_val" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="58%" android:textColor="#FF2A85" android:textSize="11sp" android:textStyle="bold" android:fontFamily="monospace" />
+            </LinearLayout>
+            <ProgressBar android:id="@+id/sys_ram_bar" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="6dp" android:layout_marginTop="4dp" android:max="100" android:progress="58" android:progressDrawable="@drawable/progress_neon_secondary" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="6dp"
+            android:orientation="vertical">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="DISK" android:textColor="#7D93B2" android:textSize="10sp" android:fontFamily="monospace" />
+                <TextView android:id="@+id/sys_disk_val" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="47%" android:textColor="#00F0FF" android:textSize="11sp" android:textStyle="bold" android:fontFamily="monospace" />
+            </LinearLayout>
+            <ProgressBar android:id="@+id/sys_disk_bar" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="6dp" android:layout_marginTop="4dp" android:max="100" android:progress="47" android:progressDrawable="@drawable/progress_neon_primary" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="6dp"
+            android:orientation="vertical">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="NET" android:textColor="#7D93B2" android:textSize="10sp" android:fontFamily="monospace" />
+                <TextView android:id="@+id/sys_net_val" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Wi-Fi" android:textColor="#FF2A85" android:textSize="11sp" android:textStyle="bold" android:fontFamily="monospace" />
+            </LinearLayout>
+            <ProgressBar android:id="@+id/sys_net_bar" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="6dp" android:layout_marginTop="4dp" android:max="100" android:progress="90" android:progressDrawable="@drawable/progress_neon_secondary" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/sys_footer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="LIVE ANDROID HARDWARE TELEMETRY"
+        android:textColor="#7D93B2"
+        android:textSize="9sp"
+        android:fontFamily="monospace"
+        android:gravity="end" />
+</LinearLayout>
